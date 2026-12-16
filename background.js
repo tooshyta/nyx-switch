@@ -7,7 +7,7 @@ function createMenus() {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
       id: MENU_PARENT,
-      title: "Nyx SWITCH",
+      title: "Nyx sxitch",
       contexts: ["selection"]
     });
 
@@ -41,7 +41,7 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
   if (!direction) return;
 
   chrome.tabs.sendMessage(tab.id, {
-    type: "Nyx_CONVERT",
+    type: "Nyx_convert",
     direction
   }, () => {
     if (chrome.runtime.lastError) {
