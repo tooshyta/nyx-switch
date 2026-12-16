@@ -1,27 +1,27 @@
 
-const MENU_PARENT = "Nyx-switch";
-const MENU_ARABIC = "Nyx-arabic";
-const MENU_ENGLISH = "Nyx-english";
+const MENU_PARENT = "nyx-switch";
+const MENU_ARABIC = "nyx-arabic";
+const MENU_ENGLISH = "nyx-english";
 
 function createMenus() {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
       id: MENU_PARENT,
-      title: "Nyx sxitch",
+      title: "Nyx switch",
       contexts: ["selection"]
     });
 
     chrome.contextMenus.create({
       id: MENU_ARABIC,
       parentId: MENU_PARENT,
-      title: "Arabic Keyboard",
+      title: "Switch to Arabic",
       contexts: ["selection"]
     });
 
     chrome.contextMenus.create({
       id: MENU_ENGLISH,
       parentId: MENU_PARENT,
-      title: "English Keyboard",
+      title: "Switch to English",
       contexts: ["selection"]
     });
   });
