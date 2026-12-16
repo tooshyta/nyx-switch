@@ -1,8 +1,8 @@
 
 {
   "manifest_version": 3,
-  "name": "NYX SWITCH",
-  "short_name": "NYX",
+  "name": "Nyx SWITCH",
+  "short_name": "Nyx",
   "version": "1.1.0",
   "description": "Switch between Arabic and English keyboard layouts instantly.",
   "permissions": [
@@ -12,7 +12,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "NYX SWITCH",
+    "default_title": "Nyx SWITCH",
     "default_popup": "popup/popup.html"
   },
   "content_scripts": [
