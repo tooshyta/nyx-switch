@@ -3,10 +3,15 @@
   "manifest_version": 3,
   "name": "Nyx switch",
   "short_name": "Nyx",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Switch selected text between Arabic and English keyboard layouts.",
   "permissions": [
-    "contextMenus"
+    "contextMenus",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
   ],
   "background": {
     "service_worker": "background.js"
