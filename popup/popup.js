@@ -4,7 +4,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const discordButton = document.querySelector(".discord-button");
 
-  discordButton.addEventListener("click", () => {
-    discordButton.classList.add("clicked");
-  });
+  if (discordButton) {
+    discordButton.addEventListener("click", () => {
+      discordButton.classList.add("clicked");
+    });
+  }
 });
