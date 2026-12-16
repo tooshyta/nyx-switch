@@ -1,13 +1,13 @@
 
-const MENU_PARENT = "nyx-switch";
-const MENU_ARABIC = "nyx-arabic";
-const MENU_ENGLISH = "nyx-english";
+const MENU_PARENT = "Nyx-switch";
+const MENU_ARABIC = "Nyx-arabic";
+const MENU_ENGLISH = "Nyx-english";
 
 function createMenus() {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
       id: MENU_PARENT,
-      title: "NYX SWITCH",
+      title: "Nyx SWITCH",
       contexts: ["selection"]
     });
 
@@ -41,7 +41,7 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
   if (!direction) return;
 
   chrome.tabs.sendMessage(tab.id, {
-    type: "NYX_CONVERT",
+    type: "Nyx_CONVERT",
     direction
   }, () => {
     if (chrome.runtime.lastError) {
