@@ -9,11 +9,11 @@
 
 body {
   width: 380px;
-  min-height: 560px;
-  overflow: hidden;
+  height: 590px;
+  overflow-y: auto;
   background: #171225;
   color: #ffffff;
-font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
 }
 
 .app {
@@ -26,12 +26,12 @@ font-family: Inter, "Segoe UI", Arial, sans-serif;
   position: fixed;
   inset: 0;
   overflow: hidden;
+  pointer-events: none;
   background:
     radial-gradient(ellipse at 15% 15%, #68469b 0%, transparent 48%),
     radial-gradient(ellipse at 90% 85%, #493078 0%, transparent 45%),
     linear-gradient(145deg, #171225, #241735 55%, #171225);
 }
-
 .orb {
   position: absolute;
   border-radius: 50%;
