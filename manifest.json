@@ -3,27 +3,32 @@
   "manifest_version": 3,
   "name": "Nyx switch",
   "short_name": "Nyx",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Switch selected text between Arabic and English keyboard layouts.",
-  "permissions": ["contextMenus", "scripting"],
-  "host_permissions": ["<all_urls>"],
+  "permissions": [
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
   "icons": {
-    "16": "icon.png",
-    "32": "icon.png",
-    "48": "icon.png",
-    "128": "icon.png"
+    "16": "nyx-icon.png",
+    "32": "nyx-icon.png",
+    "48": "nyx-icon.png",
+    "128": "nyx-icon.png"
   },
   "background": {
     "service_worker": "background.js"
   },
-   "action": {
+  "action": {
     "default_title": "Nyx switch",
     "default_popup": "popup/popup.html",
     "default_icon": {
-      "16": "icon.png",
-      "32": "icon.png",
-      "48": "icon.png",
-      "128": "icon.png"
+      "16": "nyx-icon.png",
+      "32": "nyx-icon.png",
+      "48": "nyx-icon.png",
+      "128": "nyx-icon.png"
     }
   }
 }
